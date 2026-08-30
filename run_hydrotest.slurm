@@ -1,8 +1,8 @@
 #!/bin/bash
 #SBATCH --job-name=SwiftHydro
 #SBATCH --time=00:10:00
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=4
+#SBATCH --ntasks=4
+#SBATCH --cpus-per-task=1
 #SBATCH --mem=16G
 #SBATCH --output=SwiftHydro-%j.log
 
