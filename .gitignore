@@ -13,6 +13,7 @@ config.sub
 ltmain.sh
 libtool
 build
+build-localmac/
 swift
 swift_mpi
 fof
@@ -417,4 +418,3 @@ black_formatting_env
 
 # YouCompleteMe
 .ycm_extra_conf.py
-
